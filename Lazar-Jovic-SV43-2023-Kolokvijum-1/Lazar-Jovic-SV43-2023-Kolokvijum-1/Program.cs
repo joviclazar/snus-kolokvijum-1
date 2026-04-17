@@ -22,7 +22,7 @@
 
             processingSystem.JobAborted += (job) =>
             {
-                string line = $"{DateTime.Now:O} ABORT {job.Id}{Environment.NewLine}";
+                string line = $"{DateTime.Now:O} FAILED {job.Id}{Environment.NewLine}";
                 Console.WriteLine(line);
                 lock (logLocker)
                 {
