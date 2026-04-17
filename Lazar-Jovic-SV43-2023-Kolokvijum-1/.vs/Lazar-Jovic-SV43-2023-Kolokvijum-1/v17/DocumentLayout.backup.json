@@ -1,0 +1,146 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\SNUS\\Kolokvijum1\\Lazar-Jovic-SV43-2023-Kolokvijum-1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{557D1024-2F34-4E29-A91D-9BECC1F863FF}|Lazar-Jovic-SV43-2023-Kolokvijum-1\\Lazar-Jovic-SV43-2023-Kolokvijum-1.csproj|e:\\snus\\kolokvijum1\\lazar-jovic-sv43-2023-kolokvijum-1\\lazar-jovic-sv43-2023-kolokvijum-1\\processingsystem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{557D1024-2F34-4E29-A91D-9BECC1F863FF}|Lazar-Jovic-SV43-2023-Kolokvijum-1\\Lazar-Jovic-SV43-2023-Kolokvijum-1.csproj|solutionrelative:lazar-jovic-sv43-2023-kolokvijum-1\\processingsystem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{557D1024-2F34-4E29-A91D-9BECC1F863FF}|Lazar-Jovic-SV43-2023-Kolokvijum-1\\Lazar-Jovic-SV43-2023-Kolokvijum-1.csproj|e:\\snus\\kolokvijum1\\lazar-jovic-sv43-2023-kolokvijum-1\\lazar-jovic-sv43-2023-kolokvijum-1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{557D1024-2F34-4E29-A91D-9BECC1F863FF}|Lazar-Jovic-SV43-2023-Kolokvijum-1\\Lazar-Jovic-SV43-2023-Kolokvijum-1.csproj|solutionrelative:lazar-jovic-sv43-2023-kolokvijum-1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{557D1024-2F34-4E29-A91D-9BECC1F863FF}|Lazar-Jovic-SV43-2023-Kolokvijum-1\\Lazar-Jovic-SV43-2023-Kolokvijum-1.csproj|e:\\snus\\kolokvijum1\\lazar-jovic-sv43-2023-kolokvijum-1\\lazar-jovic-sv43-2023-kolokvijum-1\\systemconfig.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{557D1024-2F34-4E29-A91D-9BECC1F863FF}|Lazar-Jovic-SV43-2023-Kolokvijum-1\\Lazar-Jovic-SV43-2023-Kolokvijum-1.csproj|solutionrelative:lazar-jovic-sv43-2023-kolokvijum-1\\systemconfig.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{557D1024-2F34-4E29-A91D-9BECC1F863FF}|Lazar-Jovic-SV43-2023-Kolokvijum-1\\Lazar-Jovic-SV43-2023-Kolokvijum-1.csproj|e:\\snus\\kolokvijum1\\lazar-jovic-sv43-2023-kolokvijum-1\\lazar-jovic-sv43-2023-kolokvijum-1\\job.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{557D1024-2F34-4E29-A91D-9BECC1F863FF}|Lazar-Jovic-SV43-2023-Kolokvijum-1\\Lazar-Jovic-SV43-2023-Kolokvijum-1.csproj|solutionrelative:lazar-jovic-sv43-2023-kolokvijum-1\\job.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 311,
+          "SelectedChildIndex": 11,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:133:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:134:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:135:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:136:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:137:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SystemConfig.xml",
+              "DocumentMoniker": "E:\\SNUS\\Kolokvijum1\\Lazar-Jovic-SV43-2023-Kolokvijum-1\\Lazar-Jovic-SV43-2023-Kolokvijum-1\\SystemConfig.xml",
+              "RelativeDocumentMoniker": "Lazar-Jovic-SV43-2023-Kolokvijum-1\\SystemConfig.xml",
+              "ToolTip": "E:\\SNUS\\Kolokvijum1\\Lazar-Jovic-SV43-2023-Kolokvijum-1\\Lazar-Jovic-SV43-2023-Kolokvijum-1\\SystemConfig.xml",
+              "RelativeToolTip": "Lazar-Jovic-SV43-2023-Kolokvijum-1\\SystemConfig.xml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003576|",
+              "WhenOpened": "2026-04-16T20:14:05.947Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Job.cs",
+              "DocumentMoniker": "E:\\SNUS\\Kolokvijum1\\Lazar-Jovic-SV43-2023-Kolokvijum-1\\Lazar-Jovic-SV43-2023-Kolokvijum-1\\Job.cs",
+              "RelativeDocumentMoniker": "Lazar-Jovic-SV43-2023-Kolokvijum-1\\Job.cs",
+              "ToolTip": "E:\\SNUS\\Kolokvijum1\\Lazar-Jovic-SV43-2023-Kolokvijum-1\\Lazar-Jovic-SV43-2023-Kolokvijum-1\\Job.cs",
+              "RelativeToolTip": "Lazar-Jovic-SV43-2023-Kolokvijum-1\\Job.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T16:17:21.375Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\SNUS\\Kolokvijum1\\Lazar-Jovic-SV43-2023-Kolokvijum-1\\Lazar-Jovic-SV43-2023-Kolokvijum-1\\Program.cs",
+              "RelativeDocumentMoniker": "Lazar-Jovic-SV43-2023-Kolokvijum-1\\Program.cs",
+              "ToolTip": "E:\\SNUS\\Kolokvijum1\\Lazar-Jovic-SV43-2023-Kolokvijum-1\\Lazar-Jovic-SV43-2023-Kolokvijum-1\\Program.cs",
+              "RelativeToolTip": "Lazar-Jovic-SV43-2023-Kolokvijum-1\\Program.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAgwCsAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T16:12:55.958Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 311,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProcessingSystem.cs",
+              "DocumentMoniker": "E:\\SNUS\\Kolokvijum1\\Lazar-Jovic-SV43-2023-Kolokvijum-1\\Lazar-Jovic-SV43-2023-Kolokvijum-1\\ProcessingSystem.cs",
+              "RelativeDocumentMoniker": "Lazar-Jovic-SV43-2023-Kolokvijum-1\\ProcessingSystem.cs",
+              "ToolTip": "E:\\SNUS\\Kolokvijum1\\Lazar-Jovic-SV43-2023-Kolokvijum-1\\Lazar-Jovic-SV43-2023-Kolokvijum-1\\ProcessingSystem.cs",
+              "RelativeToolTip": "Lazar-Jovic-SV43-2023-Kolokvijum-1\\ProcessingSystem.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAowEIAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T16:21:45.696Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:133:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
